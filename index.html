@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>质检流程 - 机械加工制造</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero">
+        <p class="badge">机械加工制造 · 质量检验流程</p>
+        <h1>工艺质检 15 步</h1>
+        <p class="subtext">
+          每个环节都可展开查看问题与对策，默认展示关键步骤，点击按钮查看更多。
+        </p>
+      </section>
+
+      <section class="steps" id="steps">
+        <article class="step-card" data-step="1">
+          <header class="step-header" type="button" aria-expanded="true">
+            <div>
+              <span class="step-num">01</span>
+              <h3>原材料检验</h3>
+            </div>
+            <span class="step-toggle">展开</span>
+          </header>
+          <div class="step-content is-open">
+            <div>
+              <h4>常见问题</h4>
+              <ul>
+                <li>材料力学性能不稳定</li>
+                <li>COA 缺失或不完整</li>
+                <li>化学成分偏差</li>
+              </ul>
+            </div>
+            <div>
+              <h4>解决方案</h4>
+              <ul>
+                <li>入库必须提供完整 COA</li>
+                <li>年度抽检材料性能</li>
+                <li>重点材料复测化学成分</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="step-card" data-step="2">
+          <header class="step-header" type="button" aria-expanded="false">
+            <div>
+              <span class="step-num">02</span>
+              <h3>下料尺寸确认</h3>
+            </div>
+            <span class="step-toggle">展开</span>
+          </header>
+          <div class="step-content">
+            <div>
+              <h4>常见问题</h4>
+              <ul>
+                <li>下料尺寸偏差大</li>
+                <li>切口毛刺过多</li>
+                <li>批次混料</li>
+              </ul>
+            </div>
+            <div>
+              <h4>解决方案</h4>
+              <ul>
+                <li>设定首件尺寸校验</li>
+                <li>刀具磨损周期化检查</li>
+                <li>批次标签双重确认</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="step-card" data-step="3">
+          <header class="step-header" type="button" aria-expanded="false">
+            <div>
+              <span class="step-num">03</span>
+              <h3>热处理前检验</h3>
+            </div>
+            <span class="step-toggle">展开</span>
+          </header>
+          <div class="step-content">
+            <div>
+              <h4>常见问题</h4>
+              <ul>
+                <li>工件表面油污残留</li>
+                <li>工装摆放不规范</li>
+                <li>标识不清晰</li>
+              </ul>
+            </div>
+            <div>
+              <h4>解决方案</h4>
+              <ul>
+                <li>热处理前清洗流程标准化</li>
+                <li>工装定位夹具统一化</li>
+                <li>扫码追溯标识</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="step-card" data-step="4">
+          <header class="step-header" type="button" aria-expanded="false">
+            <div>
+              <span class="step-num">04</span>
+              <h3>热处理过程监控</h3>
+            </div>
+            <span class="step-toggle">展开</span>
+          </header>
+          <div class="step-content">
+            <div>
+              <h4>常见问题</h4>
+              <ul>
+                <li>炉温波动大</li>
+                <li>保温时间不足</li>
+                <li>记录缺失</li>
+              </ul>
+            </div>
+            <div>
+              <h4>解决方案</h4>
+              <ul>
+                <li>每班校验热电偶</li>
+                <li>实时记录并报警</li>
+                <li>设定温度偏差阈值</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="step-card" data-step="5">
+          <header class="step-header" type="button" aria-expanded="false">
+            <div>
+              <span class="step-num">05</span>
+              <h3>粗加工尺寸检验</h3>
+            </div>
+            <span class="step-toggle">展开</span>
+          </header>
+          <div class="step-content">
+            <div>
+              <h4>常见问题</h4>
+              <ul>
+                <li>余量不足</li>
+                <li>刀路偏移</li>
+                <li>夹紧不牢</li>
+              </ul>
+            </div>
+            <div>
+              <h4>解决方案</h4>
+              <ul>
+                <li>首件记录余量</li>
+                <li>刀补参数归档</li>
+                <li>夹具检修保养</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="step-card" data-step="6">
+          <header class="step-header" type="button" aria-expanded="false">
+            <div>
+              <span class="step-num">06</span>
+              <h3>半成品外观检验</h3>
+            </div>
+            <span class="step-toggle">展开</span>
+          </header>
+          <div class="step-content">
+            <div>
+              <h4>常见问题</h4>
+              <ul>
+                <li>划伤碰伤</li>
+                <li>倒角不均匀</li>
+                <li>加工残留物</li>
+              </ul>
+            </div>
+            <div>
+              <h4>解决方案</h4>
+              <ul>
+                <li>工序转运加防护</li>
+                <li>倒角刀具巡检</li>
+                <li>吹扫清洁标准化</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="step-card is-hidden" data-step="7">
+          <header class="step-header" type="button" aria-expanded="false">
+            <div>
+              <span class="step-num">07</span>
+              <h3>精加工尺寸检验</h3>
+            </div>
+            <span class="step-toggle">展开</span>
+          </header>
+          <div class="step-content">
+            <div>
+              <h4>常见问题</h4>
+              <ul>
+                <li>尺寸漂移</li>
+                <li>工装定位误差</li>
+                <li>测量工具偏差</li>
+              </ul>
+            </div>
+            <div>
+              <h4>解决方案</h4>
+              <ul>
+                <li>定期校准量具</li>
+                <li>精加工前复测基准</li>
+                <li>首件复核签字</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="step-card is-hidden" data-step="8">
+          <header class="step-header" type="button" aria-expanded="false">
+            <div>
+              <span class="step-num">08</span>
+              <h3>表面处理检验</h3>
+            </div>
+            <span class="step-toggle">展开</span>
+          </header>
+          <div class="step-content">
+            <div>
+              <h4>常见问题</h4>
+              <ul>
+                <li>膜厚不均</li>
+                <li>附着力不足</li>
+                <li>色差明显</li>
+              </ul>
+            </div>
+            <div>
+              <h4>解决方案</h4>
+              <ul>
+                <li>首件膜厚确认</li>
+                <li>喷涂参数标准化</li>
+                <li>色板比对</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="step-card is-hidden" data-step="9">
+          <header class="step-header" type="button" aria-expanded="false">
+            <div>
+              <span class="step-num">09</span>
+              <h3>装配前检查</h3>
+            </div>
+            <span class="step-toggle">展开</span>
+          </header>
+          <div class="step-content">
+            <div>
+              <h4>常见问题</h4>
+              <ul>
+                <li>配件缺失</li>
+                <li>螺纹损伤</li>
+                <li>清洁度不足</li>
+              </ul>
+            </div>
+            <div>
+              <h4>解决方案</h4>
+              <ul>
+                <li>装配清单核对</li>
+                <li>螺纹保护套</li>
+                <li>装配前吹扫</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="step-card is-hidden" data-step="10">
+          <header class="step-header" type="button" aria-expanded="false">
+            <div>
+              <span class="step-num">10</span>
+              <h3>装配过程检验</h3>
+            </div>
+            <span class="step-toggle">展开</span>
+          </header>
+          <div class="step-content">
+            <div>
+              <h4>常见问题</h4>
+              <ul>
+                <li>扭矩不达标</li>
+                <li>装配顺序错误</li>
+                <li>间隙异常</li>
+              </ul>
+            </div>
+            <div>
+              <h4>解决方案</h4>
+              <ul>
+                <li>扭矩扳手校验</li>
+                <li>装配作业指导书可视化</li>
+                <li>关键工位双人复核</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="step-card is-hidden" data-step="11">
+          <header class="step-header" type="button" aria-expanded="false">
+            <div>
+              <span class="step-num">11</span>
+              <h3>性能测试</h3>
+            </div>
+            <span class="step-toggle">展开</span>
+          </header>
+          <div class="step-content">
+            <div>
+              <h4>常见问题</h4>
+              <ul>
+                <li>测试数据漂移</li>
+                <li>载荷超限</li>
+                <li>设备校验过期</li>
+              </ul>
+            </div>
+            <div>
+              <h4>解决方案</h4>
+              <ul>
+                <li>测试设备定期校准</li>
+                <li>异常数据复测确认</li>
+                <li>试验条件统一</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="step-card is-hidden" data-step="12">
+          <header class="step-header" type="button" aria-expanded="false">
+            <div>
+              <span class="step-num">12</span>
+              <h3>耐久性检验</h3>
+            </div>
+            <span class="step-toggle">展开</span>
+          </header>
+          <div class="step-content">
+            <div>
+              <h4>常见问题</h4>
+              <ul>
+                <li>寿命不足</li>
+                <li>磨损异常</li>
+                <li>润滑不足</li>
+              </ul>
+            </div>
+            <div>
+              <h4>解决方案</h4>
+              <ul>
+                <li>寿命样本分层检测</li>
+                <li>润滑周期可视化</li>
+                <li>磨损阈值预警</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="step-card is-hidden" data-step="13">
+          <header class="step-header" type="button" aria-expanded="false">
+            <div>
+              <span class="step-num">13</span>
+              <h3>终检尺寸复核</h3>
+            </div>
+            <span class="step-toggle">展开</span>
+          </header>
+          <div class="step-content">
+            <div>
+              <h4>常见问题</h4>
+              <ul>
+                <li>关键尺寸未覆盖</li>
+                <li>记录不完整</li>
+                <li>抽检比例不足</li>
+              </ul>
+            </div>
+            <div>
+              <h4>解决方案</h4>
+              <ul>
+                <li>关键尺寸列表化</li>
+                <li>电子记录留痕</li>
+                <li>抽检比例配置</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="step-card is-hidden" data-step="14">
+          <header class="step-header" type="button" aria-expanded="false">
+            <div>
+              <span class="step-num">14</span>
+              <h3>包装前复检</h3>
+            </div>
+            <span class="step-toggle">展开</span>
+          </header>
+          <div class="step-content">
+            <div>
+              <h4>常见问题</h4>
+              <ul>
+                <li>标识不一致</li>
+                <li>防护不足</li>
+                <li>配件遗漏</li>
+              </ul>
+            </div>
+            <div>
+              <h4>解决方案</h4>
+              <ul>
+                <li>包装清单复核</li>
+                <li>防锈防震材料标准化</li>
+                <li>扫码复核</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="step-card is-hidden" data-step="15">
+          <header class="step-header" type="button" aria-expanded="false">
+            <div>
+              <span class="step-num">15</span>
+              <h3>出货终审</h3>
+            </div>
+            <span class="step-toggle">展开</span>
+          </header>
+          <div class="step-content">
+            <div>
+              <h4>常见问题</h4>
+              <ul>
+                <li>文件资料不齐</li>
+                <li>客户特殊要求遗漏</li>
+                <li>物流防护不足</li>
+              </ul>
+            </div>
+            <div>
+              <h4>解决方案</h4>
+              <ul>
+                <li>出货资料清单化</li>
+                <li>客户要求标签提醒</li>
+                <li>物流防护方案确认</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <div class="actions">
+        <button class="primary" id="toggle-more" type="button">查看更多步骤</button>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
